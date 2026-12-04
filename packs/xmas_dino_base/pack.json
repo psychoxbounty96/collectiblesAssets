@@ -9,7 +9,7 @@
   "template": "eggReveal",
   "animation_template": "eggReveal",
   "asset_label": "Dino",
-  "allow_recolor": true,
+  "allow_recolor": false,
 
   "author": "PsYchOxBoUnTy96",
   "description": "Das Xmas Dino-Pack mit mehreren Sammel-Assets.",
